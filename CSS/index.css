@@ -1,0 +1,38 @@
+
+/* Configurações dos cards */
+:root {
+    --card-fundo: #dbeafe;
+    --card-borda: #86b7fe;
+    --card-texto: #1e3a5f;
+    --card-raio: 12px;
+    --card-espacamento: 20px;
+}
+
+.card-contato {
+    background-color: var(--card-fundo);
+    color: var(--card-texto);
+
+    border: 1px solid var(--card-borda);
+    border-radius: var(--card-raio);
+
+    padding: var(--card-espacamento);
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+
+    height: 100%;
+    transition: 0.3s;
+}
+
+.card-contato:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.18);
+}
+
+.card-contato h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card-contato p {
+    margin-top: 8px;
+}
